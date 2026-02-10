@@ -1,0 +1,7 @@
+{
+  "name": "One Piece Card Scanner",
+  "description": "Scan physical One Piece cards to identify them, check Thai market prices, and manage your collection with real-time portfolio valuation in THB.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
